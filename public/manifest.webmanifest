@@ -1,18 +1,26 @@
 
 {
+  "id": "/",
   "name": "CodeX AI",
-  "short_name": "CodeX",
-  "description": "Seu laboratório de programação com IA",
+  "short_name": "CodeX AI",
+  "description": "Seu assistente de inteligência artificial",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#090812",
-  "theme_color": "#090812",
   "orientation": "portrait",
+  "theme_color": "#090014",
+  "background_color": "#090014",
   "icons": [
     {
-      "src": "/codex-icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
