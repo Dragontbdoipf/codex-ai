@@ -1,0 +1,19 @@
+
+{
+  "name": "CodeX AI",
+  "short_name": "CodeX",
+  "description": "Seu laboratório de programação com IA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090812",
+  "theme_color": "#090812",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/codex-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
