@@ -1,27 +1,22 @@
-
 {
   "id": "/",
   "name": "CodeX AI",
   "short_name": "CodeX AI",
-  "description": "Seu assistente de inteligência artificial",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "orientation": "portrait",
-  "theme_color": "#090014",
   "background_color": "#090014",
+  "theme_color": "#090014",
   "icons": [
     {
       "src": "/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
       "src": "/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ]
 }
